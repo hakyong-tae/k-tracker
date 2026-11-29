@@ -41,6 +41,14 @@
       }
     },
     {
+      "km": 2.3,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 니콜 하이웨이역 맞은편 버스정류장",
+        "en": "Aid – Bus stop opp. Nicoll Highway Station"
+      }
+    },
+    {
       "km": 3,
       "type": "landmark",
       "name": {
@@ -57,11 +65,35 @@
       }
     },
     {
+      "km": 4.6,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 콜리어 키 OUE 베이프런트 버스정류장",
+        "en": "Aid – Bus stop, OUE Bayfront, Collyer Quay"
+      }
+    },
+    {
       "km": 5,
       "type": "landmark",
       "name": {
         "ko": "로빈슨 로드 – 라우파삿",
         "en": "Robinson Road – Lau Pa Sat"
+      }
+    },
+    {
+      "km": 5.7,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 앤슨 로드 인터내셔널 플라자",
+        "en": "Aid – Anson Road, International Plaza"
+      }
+    },
+    {
+      "km": 5.7,
+      "type": "sports-drink",
+      "name": {
+        "ko": "100PLUS",
+        "en": "100PLUS"
       }
     },
     {
@@ -73,11 +105,59 @@
       }
     },
     {
+      "km": 7.0,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 캔턴먼트역 4번 출구 버스정류장",
+        "en": "Aid – Bus stop, Cantonment Station Exit 4"
+      }
+    },
+    {
+      "km": 7.0,
+      "type": "food",
+      "name": {
+        "ko": "가당 음료",
+        "en": "Sugared drinks"
+      }
+    },
+    {
+      "km": 9.4,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 웨스트코스트 하이웨이 U턴 직후",
+        "en": "Aid – West Coast Highway, after the U-turn"
+      }
+    },
+    {
+      "km": 9.46,
+      "type": "cutoff",
+      "name": {
+        "ko": "관문 06:49 – 웨스트코스트 하이웨이 U턴",
+        "en": "Cut-off 06:49 – West Coast Highway U-turn"
+      }
+    },
+    {
       "km": 9.5,
       "type": "turnaround",
       "name": {
         "ko": "웨스트코스트 하이웨이 U턴 (약 18.6 m)",
         "en": "West Coast Highway U-turn (~18.6 m)"
+      }
+    },
+    {
+      "km": 11.7,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 케펠 로드, 케펠역 2번 출구 지나서",
+        "en": "Aid – Keppel Road, past Keppel Station Exit 2"
+      }
+    },
+    {
+      "km": 11.7,
+      "type": "sports-drink",
+      "name": {
+        "ko": "100PLUS",
+        "en": "100PLUS"
       }
     },
     {
@@ -89,11 +169,48 @@
       }
     },
     {
+      "km": 12.9,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 앤슨 로드 M호텔 앞",
+        "en": "Aid – Anson Road, M Hotel lay-by"
+      }
+    },
+    {
+      "km": 12.9,
+      "type": "food",
+      "name": {
+        "ko": "바나나",
+        "en": "Banana"
+      }
+    },
+    {
+      "km": 15.4,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 마리나 가든스 드라이브 앞 버스정류장",
+        "en": "Aid – Bus stop before Marina Gardens Drive"
+      }
+    },
+    {
+      "km": 15.4,
+      "type": "gel",
+      "name": null
+    },
+    {
       "km": 15.75,
       "type": "landmark",
       "name": {
         "ko": "가든스 바이 더 베이 (나가는 길)",
         "en": "Gardens by the Bay (outbound)"
+      }
+    },
+    {
+      "km": 16.8,
+      "type": "cutoff",
+      "name": {
+        "ko": "관문 08:02 – 마리나 바라지",
+        "en": "Cut-off 08:02 – Marina Barrage"
       }
     },
     {
@@ -105,6 +222,38 @@
       }
     },
     {
+      "km": 17.8,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 가든스 바이 더 베이 베이 이스트",
+        "en": "Aid – Gardens by the Bay, Bay East"
+      }
+    },
+    {
+      "km": 17.8,
+      "type": "sports-drink",
+      "name": {
+        "ko": "100PLUS",
+        "en": "100PLUS"
+      }
+    },
+    {
+      "km": 19.6,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 마리나 이스트 드라이브, 포트 로드 주차장 맞은편",
+        "en": "Aid – Marina East Drive, opp. Fort Road car park"
+      }
+    },
+    {
+      "km": 19.6,
+      "type": "food",
+      "name": {
+        "ko": "가당 음료",
+        "en": "Sugared drinks"
+      }
+    },
+    {
       "km": 21.1,
       "type": "landmark",
       "name": {
@@ -113,11 +262,96 @@
       }
     },
     {
+      "km": 22.0,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 이스트코스트 파크 교통안전공원 근처 (얼음)",
+        "en": "Aid – East Coast Park, near the Road Safety Park (ice chips)"
+      }
+    },
+    {
+      "km": 22.0,
+      "type": "food",
+      "name": {
+        "ko": "바나나",
+        "en": "Banana"
+      }
+    },
+    {
+      "km": 23.7,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 이스트코스트 파크 C4 구역",
+        "en": "Aid – East Coast Park, Area C4"
+      }
+    },
+    {
+      "km": 23.7,
+      "type": "gel",
+      "name": null
+    },
+    {
       "km": 24.5,
       "type": "turnaround",
       "name": {
         "ko": "이스트코스트 파크 U턴 (공식 지도상 24~25 km 사이, 근사값)",
         "en": "East Coast Park U-turn (between the 24 and 25 km markers on the official map; approximate)"
+      }
+    },
+    {
+      "km": 24.6,
+      "type": "cutoff",
+      "name": {
+        "ko": "관문 09:19 – 이스트코스트 파크 서비스 도로 D5 주차장",
+        "en": "Cut-off 09:19 – ECP service road, Car park D5"
+      }
+    },
+    {
+      "km": 25.7,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 이스트코스트 파크 레인트리 코브 버스정류장",
+        "en": "Aid – East Coast Park bus stop, Raintree Cove"
+      }
+    },
+    {
+      "km": 25.7,
+      "type": "sports-drink",
+      "name": {
+        "ko": "100PLUS",
+        "en": "100PLUS"
+      }
+    },
+    {
+      "km": 27.0,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 이스트코스트 파크 C1 주차장(파크랜드 그린)",
+        "en": "Aid – East Coast Park, Car park C1 (Parkland Green)"
+      }
+    },
+    {
+      "km": 27.0,
+      "type": "food",
+      "name": {
+        "ko": "가당 음료",
+        "en": "Sugared drinks"
+      }
+    },
+    {
+      "km": 29.4,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 이스트코스트 파크 포트 로드 출구",
+        "en": "Aid – East Coast Park, Fort Road exit"
+      }
+    },
+    {
+      "km": 29.4,
+      "type": "sports-drink",
+      "name": {
+        "ko": "100PLUS",
+        "en": "100PLUS"
       }
     },
     {
@@ -129,6 +363,22 @@
       }
     },
     {
+      "km": 31.8,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 루 크로스, 시어스 브리지 아래",
+        "en": "Aid – Rhu Cross, under Sheares Bridge"
+      }
+    },
+    {
+      "km": 31.8,
+      "type": "food",
+      "name": {
+        "ko": "바나나",
+        "en": "Banana"
+      }
+    },
+    {
       "km": 33.75,
       "type": "landmark",
       "name": {
@@ -137,11 +387,96 @@
       }
     },
     {
+      "km": 34.0,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 마리나 바라지 중앙 광장",
+        "en": "Aid – Marina Barrage, central courtyard"
+      }
+    },
+    {
+      "km": 34.0,
+      "type": "sports-drink",
+      "name": {
+        "ko": "100PLUS",
+        "en": "100PLUS"
+      }
+    },
+    {
+      "km": 35.2,
+      "type": "cutoff",
+      "name": {
+        "ko": "관문 11:05 – 가든스 바이 더 베이 메도스 주차장",
+        "en": "Cut-off 11:05 – Meadows car park, Gardens by the Bay"
+      }
+    },
+    {
+      "km": 35.3,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 가든스 바이 더 베이 메도스 주차장",
+        "en": "Aid – Gardens by the Bay, Meadows car park"
+      }
+    },
+    {
+      "km": 36.2,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 시어스 링크·시어스 애비뉴 교차로",
+        "en": "Aid – Sheares Link / Sheares Avenue junction"
+      }
+    },
+    {
+      "km": 36.2,
+      "type": "sports-drink",
+      "name": {
+        "ko": "100PLUS",
+        "en": "100PLUS"
+      }
+    },
+    {
+      "km": 36.2,
+      "type": "food",
+      "name": {
+        "ko": "가당 음료",
+        "en": "Sugared drinks"
+      }
+    },
+    {
+      "km": 36.2,
+      "type": "gel",
+      "name": null
+    },
+    {
       "km": 37.25,
       "type": "landmark",
       "name": {
         "ko": "벤자민 시어스 브리지 정상 (코스 최고점 약 28.5 m)",
         "en": "Benjamin Sheares Bridge crest (highest point, ~28.5 m)"
+      }
+    },
+    {
+      "km": 38.2,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 리퍼블릭 애비뉴, 덕 투어 경사로 맞은편 (얼음)",
+        "en": "Aid – Republic Avenue, opp. the Duck Tour ramp (ice chips)"
+      }
+    },
+    {
+      "km": 38.2,
+      "type": "sports-drink",
+      "name": {
+        "ko": "100PLUS",
+        "en": "100PLUS"
+      }
+    },
+    {
+      "km": 38.5,
+      "type": "cutoff",
+      "name": {
+        "ko": "관문 11:38 – 리퍼블릭 애비뉴–니콜 하이웨이",
+        "en": "Cut-off 11:38 – Republic Avenue – Nicoll Highway"
       }
     },
     {
@@ -158,6 +493,22 @@
       "name": {
         "ko": "니콜 하이웨이 – 옛 칼랑 공항",
         "en": "Nicoll Highway – Old Kallang Airport"
+      }
+    },
+    {
+      "km": 40.0,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 국립경기장 버스정류장",
+        "en": "Aid – Bus stop, National Stadium"
+      }
+    },
+    {
+      "km": 41.0,
+      "type": "water",
+      "name": {
+        "ko": "급수 – 칼랑 스쿼시센터 버스정류장",
+        "en": "Aid – Bus stop, Kallang Squash Centre"
       }
     },
     {
@@ -262,8 +613,8 @@
         "en": "Marina Gardens Dr → Sheares Ave → Benjamin Sheares Bridge → Republic Blvd → Merdeka Bridge"
       },
       "tip": {
-        "ko": "36.5~37.3 km에서 벤자민 시어스 브리지를 약 18 m 올라가는 코스 최대 오르막입니다. 다리 직전 푸드존에서 보충하고, 보폭을 줄여 넘은 뒤 내리막에서 회복하세요.",
-        "en": "Between 36.5 and 37.3 km the Benjamin Sheares Bridge climbs about 18 m, the biggest hill of the day. Refuel at the food zone before the bridge, shorten your stride to get over it, then recover on the way down."
+        "ko": "36.5~37.3 km에서 벤자민 시어스 브리지를 약 18 m 올라가는 코스 최대 오르막입니다. 바로 앞 36.2 km 급수대에서 물·100PLUS·젤을 챙기고, 보폭을 줄여 넘으세요.",
+        "en": "Benjamin Sheares Bridge, 36.5–37.3 km, climbs about 18 m: the biggest hill on the course. Take water, 100PLUS and a gel at the 36.2 km station just before it, and shorten your stride on the way up."
       }
     },
     {
@@ -282,39 +633,42 @@
   "notes": {
     "ko": [
       "2026년부터 대회명이 'BYD 싱가포르 국제 마라톤 presented by adidas'로 바뀌었고 주최사도 SG International Marathon Pte Ltd로 바뀌었습니다. 스탠다드차타드는 이제 10 km 종목만 후원합니다. 공식 사이트는 singaporeinternationalmarathon.com이며, 옛 singaporemarathon.com에는 2025년 정보만 있습니다.",
-      "풀코스는 12월 6일(일) 오전 4시 30분에 출발합니다. 출발은 F1 피트 빌딩, 결승은 국립경기장(더 칼랑) 안입니다. 주최 측은 최소 1시간 전 도착을 권합니다.",
-      "제한시간은 7시간이며 '마지막 주자가 출발선을 통과한 시점부터' 계산합니다. 중간 컷오프 지점은 대회가 가까워지면 공개될 예정입니다(2026-10-22 기준 미공개).",
-      "출발 펜(구역)은 신청 시 입력한 예상 기록으로 배정되고, 배번의 알파벳으로 표시됩니다. 배정 후에는 바꿀 수 없습니다. 펜 마감 시각은 아직 공개되지 않았습니다.",
-      "짐 보관은 신청할 때 18 싱가포르달러에 구매해야 합니다. 배번 수령 때 받은 전용 가방만 받으며, 출발 지점 Gear Bag Deposit 카운터에 맡기고 결승 지점에서 찾습니다. 운영 시간은 아직 공개되지 않았습니다.",
+      "풀코스는 12월 6일(일) 04:30에 출발합니다(프로 선수 04:15, 국가선수권 04:22). 출발은 F1 피트 빌딩, 결승은 국립경기장 안입니다. 출발 구역(스타트 빌리지)은 02:30에 열려요.",
+      "제한시간은 7시간이고 마지막 주자가 출발선을 지난 시점부터 셉니다(대략 12:15 마감). 중간 관문은 5곳입니다: 9.46km 웨스트코스트 하이웨이 U턴 06:49, 16.8km 마리나 바라지 08:02, 24.6km 이스트코스트 파크 D5 주차장 09:19, 35.2km 메도스 주차장 11:05, 38.5km 리퍼블릭 애비뉴–니콜 하이웨이 11:38. 마지막 주자 출발 기준의 대략값이라 출발이 늦어지면 그만큼 조정됩니다.",
+      "출발 펜은 신청 때 적은 예상 기록으로 배정되고 배번의 알파벳으로 표시되며, 바꿀 수 없습니다. 펜 마감은 A 04:27, B 04:29, C 04:32, D 04:37, E 04:42, F 04:47, G 04:52, H 04:57, I 05:10이고 마지막 주자 출발은 05:15 예정이에요. 주최 측은 출발 45분 전까지 도착하라고 안내하며, 늦으면 출발하지 못할 수 있습니다.",
+      "짐 보관은 신청할 때 18 싱가포르달러에 산 사람만 쓸 수 있고, 배번 수령 때 받은 전용 가방(스티커 부착)만 받습니다. 맡기는 곳은 리퍼블릭 불러바드(02:30~05:05), 찾는 곳은 국립경기장 링로드의 결승 빌리지(06:30~14:00)이며 결승 후 웨스트 터널 쪽 안내를 따라가면 됩니다.",
       "대회 당일 새벽에는 남북선·동서선·순환선 일부 구간이 오전 2시 30분부터 15분 간격으로 운행하며 누구나 무료입니다. 무료 열차의 마지막 출발은 오전 4시 30분, Bukit Batok·Jurong East·Tanah Merah·Serangoon역입니다. 운행하는 역 목록은 보도자료에서 확인하세요.",
       "차량 하차 추천 지점(출발선 인근)은 Millenia Walk, Marina Square, Suntec City 컨벤션센터, Esplanade, Raffles City입니다.",
       "일출은 약 06:54, 시민박명 시작은 약 06:32입니다(NOAA 태양 계산식으로 산출). 출발 후 약 2시간은 어둠 속에서 달립니다.",
       "12월 싱가포르의 일평균 최저기온은 24.3°C이고, 상대습도는 해 뜨기 직전에 가장 높아 90%를 넘습니다(12월 일최고 평균 96%). 북동 몬순 초기 우기라 12월은 연중 가장 비가 많은 달(평균 331.9 mm, 약 19일)입니다. 약한 비에는 대회를 강행하고, 뇌우나 연무 때는 지연·중단·취소될 수 있습니다.",
-      "급수대·스포츠음료·젤의 위치와 간격은 아직 공개되지 않았습니다(러너 안내서 미발행). 그래서 POI에는 급수 지점을 넣지 않았습니다. 100PLUS가 공식 이온음료 후원사이고, 언론 보도에 따르면 벤자민 시어스 브리지 오르막 직전에 푸드존이 있습니다.",
+      "급수대는 22곳이고 모두 물이 있습니다. 100PLUS(이온음료)는 5.7·11.7·17.8·25.7·29.4·34·36.2·38.2km, 젤은 15.4·23.7·36.2km, 바나나는 12.9·22·31.8km, 가당 음료는 7·19.6·27·36.2km, 얼음은 22·38.2km에 있어요. 시어스 브리지 오르막 직전인 36.2km는 물·100PLUS·가당 음료·젤을 한곳에서 모두 받을 수 있는 유일한 급수대입니다.",
       "인증 응급처치 자격을 갖춘 '메딕 러너'가 하프와 풀 코스에 최대 200명 배치되고, 전문 의료팀도 코스 곳곳에 대기합니다.",
       "코스는 대부분 한 방향으로 흐르지만 마리나 바라지 위 약 300 m는 양방향입니다. 이스트코스트 파크에서는 나갈 때 자전거도로, 돌아올 때 서비스 도로를 씁니다. 공식 누적 상승은 96.1 m, 하강은 94.5 m입니다.",
-      "배번 수령은 12월 3~5일 Arena Park, The Kallang(5 Stadium Drive)에서 하며, 5일 오후 6시가 마지막 입장입니다.",
-      "공식 지도는 '2026년 8월 17일 기준이며 변경될 수 있음'이라고 밝히고 있습니다."
+      "배번 수령은 12월 3~5일 Arena Park, The Kallang(5 Stadium Drive)에서 하며 5일은 18:00에 마감합니다. 대회 당일 수령은 없어요.",
+      "공식 지도는 '2026년 11월 11일 기준이며 바뀔 수 있음'이라고 밝히고 있습니다. 이 페이지의 코스선은 공식 지도를 따라 그린 근사값이라 급수·관문 위치가 실제와 수십 m 어긋날 수 있어요."
     ],
     "en": [
       "From 2026 the race is the 'BYD Singapore International Marathon presented by adidas', run by a new organiser, SG International Marathon Pte Ltd. Standard Chartered now sponsors only the 10 km. The official site is singaporeinternationalmarathon.com; the old singaporemarathon.com only has 2025 content.",
-      "The marathon starts at 4:30 am on Sunday 6 Dec, from the F1 Pit Building, and finishes inside the National Stadium (The Kallang). The organiser advises arriving at least 1 hour before the start.",
-      "The cut-off is 7 hours, counted from when the last starter crosses the start line. Intermediate cut-off points will be released closer to the event (not published as of 2026-10-22).",
-      "Start pens are assigned from the predicted finish time you entered at registration and shown by the letter on your bib. They cannot be changed. Pen closing times have not been published yet.",
-      "Bag deposit costs S$18 and must be bought at registration. Only the official bag issued at pack collection is accepted. Drop it at the Gear Bag Deposit counters at the start and collect it at the finish. Hours have not been published yet.",
+      "The marathon starts at 04:30 on Sunday 6 December (professional field 04:15, national championships 04:22). It starts at the F1 Pit Building and finishes inside the National Stadium. The Start Village opens at 02:30.",
+      "The cut-off is 7 hours, counted from when the last runner crosses the start line (roughly 12:15). There are five intermediate cut-offs: 9.46 km West Coast Highway U-turn 06:49, 16.8 km Marina Barrage 08:02, 24.6 km ECP Car park D5 09:19, 35.2 km Meadows car park 11:05, 38.5 km Republic Avenue – Nicoll Highway 11:38. They are approximate and based on the last starter, so they shift if the start is delayed.",
+      "Start pens are assigned from the finish time you entered, shown by the letter on your bib, and can't be changed. Pens close at A 04:27, B 04:29, C 04:32, D 04:37, E 04:42, F 04:47, G 04:52, H 04:57 and I 05:10; the last runners are due to start at 05:15. The organiser asks runners to arrive at least 45 minutes before the start, and late arrivals may not be allowed to start.",
+      "Bag deposit is only for runners who bought it at entry (SGD 18), and only the official gear bag with its sticker is accepted. Drop it at Republic Boulevard (02:30–05:05) and collect it at the Finish Village on the National Stadium Ring Road (06:30–14:00), following the signs through the West Tunnel after the finish.",
       "On race morning, selected North-South, East-West and Circle Line sections run from 2:30 am every 15 minutes, free for everyone. The last free departures are at 4:30 am from Bukit Batok, Jurong East, Tanah Merah and Serangoon. The list of open stations is in the press release.",
       "Suggested drop-off points near the start are Millenia Walk, Marina Square, Suntec City Convention Centre, Esplanade and Raffles City.",
       "Sunrise is around 06:54 and civil dawn around 06:32 (computed with the NOAA solar algorithm), so the first two hours or so are run in the dark.",
       "In December Singapore's mean daily minimum is 24.3°C. Humidity peaks just before sunrise at over 90% (December mean daily maximum: 96%). December is the early wet phase of the Northeast Monsoon and the wettest month (mean 331.9 mm over about 19 rain days). The race goes ahead in light rain but may be delayed, suspended or cancelled for thunderstorms or haze.",
-      "Positions and spacing of water, isotonic and gel stations have not been published yet (no Runner's Information Guide so far), so no aid-station POIs are listed. 100PLUS is the official isotonic sponsor, and press reports mention a food zone just before the Benjamin Sheares Bridge climb.",
+      "There are 22 aid stations, all with water. 100PLUS (isotonic) is at 5.7, 11.7, 17.8, 25.7, 29.4, 34, 36.2 and 38.2 km; gels at 15.4, 23.7 and 36.2 km; bananas at 12.9, 22 and 31.8 km; sugared drinks at 7, 19.6, 27 and 36.2 km; ice chips at 22 and 38.2 km. The 36.2 km station, just before the Sheares Bridge climb, is the only one with water, 100PLUS, sugared drinks and gels together.",
       "Up to 200 certified first-aid 'Medic Runners' will be on the half and full marathon courses, alongside professional medical teams along the route.",
       "The course is mostly one-directional, except for about 300 m on the Marina Barrage that is run both ways. In East Coast Park runners go out on the cycling path and return on the service road. Official total gain is 96.1 m and loss is 94.5 m.",
-      "Race pack collection is 3–5 Dec at Arena Park, The Kallang (5 Stadium Drive), with last entry at 6 pm on 5 Dec.",
-      "The official map states the route is 'accurate as of 17 August 2026 and subject to change'."
+      "Race packs are collected 3–5 December at Arena Park, The Kallang (5 Stadium Drive); collection closes at 18:00 on the 5th. There is no race-day collection.",
+      "The official map is marked accurate as of 11 November 2026 and subject to change. The line on this page is traced from the official map, so aid and cut-off positions may be off by a few tens of metres."
     ]
   },
   "sources": [
     "https://singaporeinternationalmarathon.com/events/byd-marathon/",
+    "https://singaporeinternationalmarathon.com/wp-content/uploads/2026/11/42km-FULL-with-Aid-Stations.jpg",
+    "https://singaporeinternationalmarathon.com/wp-content/uploads/2026/11/SGIM26-Runners-Guide-1.pdf",
+    "https://singaporeinternationalmarathon.com/runnersguide/",
     "https://singaporeinternationalmarathon.com/wp-content/uploads/2026/10/SGIM-FULL-M-Race-Route-Map-Elevation-Profile-2.jpg",
     "https://singaporeinternationalmarathon.com/events/races",
     "https://singaporeinternationalmarathon.com/faqs/",

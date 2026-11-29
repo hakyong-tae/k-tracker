@@ -9,7 +9,7 @@ Race day is **Sun 2026-12-06**, flag-off **04:30** (SGT), with a 7 h cut-off cou
   - The route goes west to a U-turn on the West Coast Highway (9.5 km) and east to a U-turn in East Coast Park (between 24 and 25 km).
   - Benjamin Sheares Bridge comes at 37.25 km. Official gain/loss is 96.1 m / 94.5 m.
 - **No GPX has been published.** The official page links a course *video* called `GPX_Final_091026_1.mp4`, but no GPX file. A search for a community GPX of the 2026 course found nothing.
-- **Not published yet:** the Runner's Information Guide, aid-station positions, intermediate cut-offs, pen closing times and bag-deposit hours.
+- **Runners' Guide published (Nov 2026):** https://singaporeinternationalmarathon.com/runnersguide/ (PDF `SGIM26-Runners-Guide-1.pdf`, marathon page 41). It gives 22 aid stations with contents, 5 intermediate cut-offs, pen closing times and bag deposit/collection hours; all of these are now in `race.json` (updated 2026-11-29). The route map in the guide is marked accurate as of 11 November 2026.
 
 ## How `course.gpx` was produced (type: approximated-from-official-map)
 1. **Trace the route line.** Downloaded the official route-map JPG to a scratch folder (not copied here). Extracted the orange route line by colour, then used Dijkstra shortest paths between every printed km marker and both U-turns to trace it in order.
@@ -36,7 +36,7 @@ The traced distance matches the official km markers within about ±0.15 km up to
   - Parallel out-and-back carriageways are merged into one line.
   - Small details such as exact U-turn points, the Crawford St/Java Rd turns, the 300 m Marina Barrage two-way stretch and the stadium entry are only as accurate as the map drawing.
 - **Some POI km values.** Km values come from the official km markers and profile labels. The East Coast Park U-turn (24.5 km) is read off the map between the 24 and 25 km markers.
-- **Aid stations.** None are listed because no positions have been published. Add water, isotonic, gel, medical, toilet and cut-off POIs once the Runner's Information Guide comes out.
+- **Aid stations.** Added from the Runners' Guide table (km values as printed). Medical posts, cooling zones and toilets are only drawn on the guide map without km values, so they are not listed.
 - **Notes to re-check in race week:** pen and bag-deposit times, the list of MRT stations open early, and road closures.
 
 ## Sources
