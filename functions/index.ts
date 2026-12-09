@@ -45,6 +45,11 @@ export const onRequestGet = async (ctx: Ctx) => {
   <p class="wrap muted small feed-empty" hidden>${ko ? '조건에 맞는 대회가 없어요.' : 'No races match.'}</p>
 
   <section class="wrap block cta-row">
+    <a class="cta" href="/calendar${q}">
+      <span class="cta-ic">${raw(icon('calendar', 22))}</span>
+      <span><b>${ko ? '아시아 마라톤 대회 캘린더' : 'Asian marathon calendar'}</b><small>${ko ? '세계육상 라벨 등급·스탠다드차타드 시리즈·접수 시기를 한 페이지에서 비교해요.' : 'Compare World Athletics labels, Standard Chartered races and entry windows.'}</small></span>
+      ${raw(icon('arrowRight', 18))}
+    </a>
     <a class="cta" href="/submit${q}">
       <span class="cta-ic">${raw(icon('upload', 22))}</span>
       <span><b>${ko ? '코스 GPX 올리기' : 'Share a course GPX'}</b><small>${ko ? '뛰어본 대회의 GPX를 보내주시면 확인 후 코스 페이지를 만들어요.' : 'Send a GPX of a race you ran and we will build its course page.'}</small></span>

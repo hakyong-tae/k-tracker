@@ -78,6 +78,7 @@ ${ads ? raw(`<script async src="https://pagead2.googlesyndication.com/pagead/js/
 <header class="topbar">
   <a class="brand" href="/${o.lang === 'en' ? '?lang=en' : ''}">${raw(LOGO)}<span>${BRAND.name}</span></a>
   <nav class="topnav">
+    <a href="/calendar${o.lang === 'en' ? '?lang=en' : ''}">${o.lang === 'ko' ? '대회 캘린더' : 'Calendar'}</a>
     <a href="/${o.lang === 'en' ? '?lang=en&f=live' : '?f=live'}">${o.lang === 'ko' ? '실시간 응원' : 'Live'}</a>
     <a class="hide-xs" href="/submit${o.lang === 'en' ? '?lang=en' : ''}">${t(o.lang, 'submitCourse')}</a>
     <a class="lang" href="${o.path}?lang=${other}" data-lang="${other}">${other === 'en' ? 'EN' : '한국어'}</a>

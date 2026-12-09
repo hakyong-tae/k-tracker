@@ -2,7 +2,7 @@
 // Covers: home, race page render + canvas, SEO files, public submit, admin login → approve → publish, auth guard.
 // Puppeteer is not a dependency of this repo; point PUPPETEER_PATH at any install.
 import { createRequire } from 'node:module';
-import { readFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, readdirSync, mkdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 
 const require = createRequire(import.meta.url);
@@ -69,8 +69,21 @@ try {
   await new Promise((res) => setTimeout(res, 2500));
   const km = Number(await page.$eval('#p-km', (e) => e.textContent));
   ok(km > 0.05, `playback advances (${km} km)`);
-  ok(await page.$eval('#wx', (e) => e.querySelectorAll('.wx-h').length > 0), 'weather hours loaded');
   await page.screenshot({ path: `${OUT}/race.png` });
+
+  // Weather exists only before a race: check the next upcoming race in data/races, never a fixed slug that expires
+  const day = (n) => new Date(Date.now() + n * 86400000).toISOString().slice(0, 10);
+  const races = readdirSync('data/races').map((d) => JSON.parse(readFileSync(`data/races/${d}/race.json`, 'utf8'))).sort((a, b) => a.date.localeCompare(b.date));
+  const next = races.find((x) => x.date >= day(1)), past = races.findLast((x) => x.date <= day(-2));
+  if (next) {
+    await page.goto(`${BASE}/r/${next.slug}`, { waitUntil: 'networkidle0' });
+    await page.waitForSelector('#wx .wx-h', { timeout: 20000 }).catch(() => null);
+    ok((await page.$$('#wx .wx-h')).length > 0, `weather hours loaded (${next.slug})`);
+  } else console.log('- weather skipped (no upcoming race in data/races)');
+  if (past) {
+    await page.goto(`${BASE}/r/${past.slug}`, { waitUntil: 'networkidle0' });
+    ok(/끝난 대회|race is over/.test(await page.$eval('#wx', (e) => e.textContent)), `finished race says it is over, not a weather error (${past.slug})`);
+  }
 
   for (const [p, needle] of [['/sitemap.xml', '/r/singapore-2026'], ['/robots.txt', 'Sitemap:']]) {
     const t = await (await fetch(BASE + p)).text();

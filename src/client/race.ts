@@ -298,7 +298,15 @@ async function loadWeather() {
     wx = r.ok ? ((await r.json()) as WeatherReport | null) : null;
   } catch { wx = null; }
   wxEl.innerHTML = '';
-  if (!wx || !wx.hours?.length) { wxEl.append(h('p', { class: 'muted' }, lang === 'ko' ? '날씨 정보를 불러오지 못했어요.' : 'Weather unavailable.')); return; }
+  if (!wx || !wx.hours?.length) {
+    // the API returns nothing from 12 h after the start (functions/_lib/weather.ts)
+    const over = Date.now() - startInstant.getTime() > 12 * 3600000;
+    const msg = over
+      ? (lang === 'ko' ? '끝난 대회라 날씨 예보가 없어요.' : 'This race is over, so there is no forecast.')
+      : (lang === 'ko' ? '날씨 정보를 불러오지 못했어요.' : 'Weather unavailable.');
+    wxEl.append(h('p', { class: 'muted' }, msg));
+    return;
+  }
   wxEl.append(
     h('p', { class: 'muted small' }, wx.kind === 'forecast' ? `${t(lang, 'forecast')} · ${t(lang, 'forecastNote')}` : `${t(lang, 'climate')} (${wx.years?.join(', ')}) · ${t(lang, 'climateNote')}`),
     h('div', { class: 'wx-hours' }, wx.hours.map((x) => h('div', { class: 'wx-h' },

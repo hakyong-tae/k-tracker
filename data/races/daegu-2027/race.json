@@ -1,0 +1,258 @@
+{
+  "slug": "daegu-2027",
+  "name": {
+    "ko": "2027 대구마라톤",
+    "en": "Daegu Marathon 2027"
+  },
+  "date": "2027-02-28",
+  "startTime": "08:00",
+  "timezone": "Asia/Seoul",
+  "country": "KR",
+  "city": {
+    "ko": "대구",
+    "en": "Daegu"
+  },
+  "distance": "full",
+  "officialUrl": "https://daegumarathon.daegu.go.kr/",
+  "cutoff": "6:00",
+  "courseSource": {
+    "type": "approximated-from-official-map",
+    "url": "https://daegumarathon.daegu.go.kr/kor/index.do?menu_id=00001802",
+    "note": {
+      "ko": "2027년 공식 GPX가 없어(2026-12-10 기준) 공식 코스 페이지의 코스맵에 그려진 경로 순서와 5 km 표지 위치를 따라 OpenStreetMap 도로 위에 그린 근사 경로예요. 도로 중심선에서 10 m 안쪽의 최단 주행선으로 다듬었고, 측정 거리는 42.14 km(−0.1%)입니다. 고도는 SRTM·ASTER 지형 자료를 평활화한 값이라 도심에서는 몇 m씩 어긋날 수 있어요. 공식 GPX나 교차로별 km 표가 나오면 교체합니다.",
+      "en": "No official 2027 GPX had been published as of 2026-12-10, so this track follows the route order and 5 km marker positions on the official course map and is drawn on OpenStreetMap roads. It is trimmed to the shortest line within 10 m of the road centre and measures 42.14 km (−0.1%). Elevation is smoothed SRTM/ASTER terrain data and may be off by a few metres in the city. It will be replaced once an official GPX or a per-intersection km table is released."
+    }
+  },
+  "pois": [
+    {
+      "km": 0,
+      "type": "landmark",
+      "name": {
+        "ko": "출발 – 대구시청 동인청사 앞 (국채보상로)",
+        "en": "Start – Daegu City Hall Dongin building (Gukchaebosang-ro)"
+      }
+    },
+    {
+      "km": 1.5,
+      "type": "landmark",
+      "name": {
+        "ko": "청구네거리",
+        "en": "Cheonggu junction"
+      }
+    },
+    {
+      "km": 4.7,
+      "type": "landmark",
+      "name": {
+        "ko": "반월당네거리",
+        "en": "Banwoldang junction"
+      }
+    },
+    {
+      "km": 8.95,
+      "type": "turnaround",
+      "name": {
+        "ko": "1차 반환점 – 감삼 (달구벌대로)",
+        "en": "1st U-turn – Gamsam (Dalgubeol-daero)"
+      }
+    },
+    {
+      "km": 13.75,
+      "type": "landmark",
+      "name": {
+        "ko": "봉산육거리 – 남쪽으로 꺾음",
+        "en": "Bongsan six-way junction – turn south"
+      }
+    },
+    {
+      "km": 20,
+      "type": "landmark",
+      "name": {
+        "ko": "두산오거리 – 북쪽으로 꺾음",
+        "en": "Dusan five-way junction – turn north"
+      }
+    },
+    {
+      "km": 23.25,
+      "type": "landmark",
+      "name": {
+        "ko": "범어네거리",
+        "en": "Beomeo junction"
+      }
+    },
+    {
+      "km": 27.85,
+      "type": "landmark",
+      "name": {
+        "ko": "연호네거리",
+        "en": "Yeonho junction"
+      }
+    },
+    {
+      "km": 30.8,
+      "type": "turnaround",
+      "name": {
+        "ko": "2차 반환점 – 신매 (달구벌대로)",
+        "en": "2nd U-turn – Sinmae (Dalgubeol-daero)"
+      }
+    },
+    {
+      "km": 38.35,
+      "type": "landmark",
+      "name": {
+        "ko": "범어네거리 (두 번째)",
+        "en": "Beomeo junction (2nd pass)"
+      }
+    },
+    {
+      "km": 42.04,
+      "type": "landmark",
+      "name": {
+        "ko": "중앙네거리 – 결승 직전",
+        "en": "Jungang junction – just before the finish"
+      }
+    }
+  ],
+  "segments": [
+    {
+      "fromKm": 0,
+      "toKm": 5,
+      "title": {
+        "ko": "동인청사 → 청구네거리 → 수성네거리 → 봉산육거리 → 반월당",
+        "en": "Dongin City Hall → Cheonggu → Suseong → Bongsan → Banwoldang"
+      },
+      "tip": {
+        "ko": "국채보상로에서 출발해 동쪽으로 갔다가 남쪽으로 내려와 달구벌대로에 올라섭니다. 2 km 전후 수성로에 10 m쯤 완만한 오르막이 있을 뿐 평탄하니, 혼잡한 초반에는 목표 페이스보다 조금 느리게 들어가세요.",
+        "en": "You start on Gukchaebosang-ro, head east, then drop south onto Dalgubeol-daero. Apart from a gentle 10 m rise on Suseong-ro around 2 km it is flat, so run a little under goal pace while the field is crowded."
+      }
+    },
+    {
+      "fromKm": 5,
+      "toKm": 10,
+      "title": {
+        "ko": "반월당 → 달구벌대로 서쪽 → 반고개 → 감삼 반환",
+        "en": "Banwoldang → Dalgubeol-daero west → Bangogae → Gamsam U-turn"
+      },
+      "tip": {
+        "ko": "반월당을 지나 달구벌대로를 서쪽으로 곧게 달립니다. 5~6 km에 반고개를 향해 9 m쯤 오른 뒤 내려가 9 km 부근 감삼에서 U턴해요. 반환점 앞에서 속도를 줄이고 바깥쪽으로 크게 도세요.",
+        "en": "Past Banwoldang you run straight west on Dalgubeol-daero. You climb about 9 m toward Bangogae at 5–6 km, then descend to the U-turn at Gamsam near 9 km. Slow down before the turn and take it wide."
+      }
+    },
+    {
+      "fromKm": 10,
+      "toKm": 15,
+      "title": {
+        "ko": "감삼 → 반고개 → 반월당 → 봉산육거리 → 이천로",
+        "en": "Gamsam → Bangogae → Banwoldang → Bongsan → Icheon-ro"
+      },
+      "tip": {
+        "ko": "돌아오는 길에 10~12 km 반고개 쪽으로 2 km 가까이 16 m를 오릅니다. 경사는 1% 안팎이니 페이스를 억지로 지키기보다 호흡을 유지하고, 반월당을 지나 봉산육거리에서 남쪽으로 꺾어요.",
+        "en": "On the way back you climb about 16 m over nearly 2 km toward Bangogae (10–12 km). It is only about 1%, so keep your breathing even rather than forcing pace, then turn south at Bongsan after Banwoldang."
+      }
+    },
+    {
+      "fromKm": 15,
+      "toKm": 20,
+      "title": {
+        "ko": "봉명네거리 → 농협네거리 → 상동네거리 → 두산오거리",
+        "en": "Bongmyeong → Nonghyup → Sangdong → Dusan"
+      },
+      "tip": {
+        "ko": "남쪽 순환 구간입니다. 13 km부터 20 km까지 7 km에 걸쳐 25 m쯤 아주 완만하게 오르는데, 눈에 잘 띄지 않아 페이스가 슬며시 떨어지기 쉬워요. 꺾이는 교차로가 많으니 안쪽 라인을 타세요.",
+        "en": "This is the southern loop. From 13 to 20 km the road rises about 25 m very gradually, easy to miss and easy to lose pace on. There are many turns, so run the inside line."
+      }
+    },
+    {
+      "fromKm": 20,
+      "toKm": 25,
+      "title": {
+        "ko": "두산오거리 → 동대구로 → 범어네거리 → 만촌 방면",
+        "en": "Dusan → Dongdaegu-ro → Beomeo → toward Manchon"
+      },
+      "tip": {
+        "ko": "두산오거리에서 북쪽으로 올라 범어네거리에서 달구벌대로 동쪽으로 갑니다. 23 km부터 26 km까지 3 km 동안 28 m를 오르니 하프를 지난 이 구간에서 힘을 아껴 두세요.",
+        "en": "Head north from Dusan, then east on Dalgubeol-daero at Beomeo. From 23 to 26 km you climb 28 m over 3 km, so save energy here after halfway."
+      }
+    },
+    {
+      "fromKm": 25,
+      "toKm": 30,
+      "title": {
+        "ko": "만촌네거리 → 연호네거리 → 신매 방면",
+        "en": "Manchon → Yeonho → toward Sinmae"
+      },
+      "tip": {
+        "ko": "26 km 고개를 넘으면 연호까지 내리막이고, 28 km 부근에 다시 20 m를 2.7%로 오르는 짧고 가파른 오르막이 있어요. 코스에서 가장 기복이 큰 구간이니 오르막은 보폭을 줄여 넘기세요.",
+        "en": "After the crest near 26 km it runs downhill to Yeonho, then a short, steep 20 m climb at about 2.7% comes near 28 km. This is the hilliest part of the course, so shorten your stride on the climbs."
+      }
+    },
+    {
+      "fromKm": 30,
+      "toKm": 35,
+      "title": {
+        "ko": "신매 반환 → 연호네거리 → 만촌 방면 오르막",
+        "en": "Sinmae U-turn → Yeonho → climb toward Manchon"
+      },
+      "tip": {
+        "ko": "31 km 직전 신매에서 두 번째로 U턴합니다. 돌아오는 길 34~35 km에 35 m를 2%대로 오르는 코스 최대 오르막이 있으니, 30 km까지 남겨 둔 힘을 여기서 쓰세요.",
+        "en": "The second U-turn is at Sinmae just before 31 km. On the way back the biggest climb of the course, 35 m at over 2%, comes at 34–35 km. Spend what you saved here."
+      }
+    },
+    {
+      "fromKm": 35,
+      "toKm": 40,
+      "title": {
+        "ko": "고개 정상 → 만촌네거리 → 범어네거리 → 수성네거리",
+        "en": "Crest → Manchon → Beomeo → Suseong"
+      },
+      "tip": {
+        "ko": "35 km 고개를 넘으면 범어네거리까지 약 30 m를 내려갑니다. 내리막에서 보폭을 너무 키우면 다리가 먼저 무너지니 케이던스를 올려 속도를 받으세요.",
+        "en": "After the crest at 35 km you drop about 30 m to Beomeo. Overstriding downhill will wreck your legs, so lift your cadence and let the speed come."
+      }
+    },
+    {
+      "fromKm": 40,
+      "toKm": 42.195,
+      "title": {
+        "ko": "달구벌대로 → 반월당 → 중앙네거리 → 국채보상로 결승",
+        "en": "Dalgubeol-daero → Banwoldang → Jungang → finish on Gukchaebosang-ro"
+      },
+      "tip": {
+        "ko": "남은 2 km는 평탄합니다. 반월당에서 북쪽으로 꺾어 중앙네거리를 지나면 바로 결승이고, 결승은 출발점보다 550 m쯤 서쪽이에요.",
+        "en": "The last 2 km are flat. Turn north at Banwoldang, pass Jungang junction and the finish is right there, about 550 m west of the start."
+      }
+    }
+  ],
+  "notes": {
+    "ko": [
+      "2027년 대회는 2월 28일(일) 08:00에 출발합니다(공식 사이트 확정). 2026년까지는 대구스타디움에서 출발했지만 2027년부터 국채보상운동기념공원·대구시청 동인청사 일대 도심 출발·도착으로 코스를 전면 개편했고, 출발 시각도 09:00에서 08:00으로 앞당겼어요.",
+      "출발은 국채보상로의 동인청사 앞, 결승은 중앙네거리 바로 동쪽 국채보상로로, 두 지점이 550 m쯤 떨어져 있어요. 공식 통제 해제 시각표에는 출발 지점이 08:10으로 적혀 있습니다.",
+      "제한시간은 풀코스 6시간입니다. 공식 코스 페이지의 구간별 통제 해제 시각은 5 km 08:53, 10 km 09:35, 15 km 10:18, 20 km 11:01, 25 km 11:43, 30 km 12:26, 35 km 13:09, 40 km 13:51, 결승 14:10이에요.",
+      "반환점은 두 곳(서쪽 감삼, 동쪽 신매)이고, 반월당~범어 사이 달구벌대로는 갈 때와 돌아올 때 두 번 지납니다.",
+      "급수·의료·화장실 위치는 아직 공개되지 않았어요(2026-12-10 기준). 요강이 공개되면 추가합니다.",
+      "대구시는 코스 계측 후 일부가 바뀔 수 있다고 안내하고 있고, 교통통제 안내 페이지는 아직 준비 중이에요.",
+      "세계육상연맹(World Athletics) 골드 라벨 대회로, 2026년까지 4년 연속 골드 라벨을 받았어요. 2027년 라벨은 아직 확인되지 않았습니다.",
+      "풀코스 접수(2026년 10월)와 추가모집(11월 23~24일)은 끝났습니다. 전체 정원은 3만2000명이에요."
+    ],
+    "en": [
+      "The 2027 race starts at 08:00 on Sunday 28 February (confirmed on the official site). Until 2026 it started at Daegu Stadium; from 2027 the course has been completely redesigned to start and finish downtown around Gukchaebosang Memorial Park and the City Hall Dongin building, and the start moved from 09:00 to 08:00.",
+      "The start is on Gukchaebosang-ro in front of the Dongin building and the finish is on the same road just east of Jungang junction, about 550 m apart. The official road-reopening table lists the start point at 08:10.",
+      "The marathon cut-off is 6 hours. The official course page lists road reopening at 5 km 08:53, 10 km 09:35, 15 km 10:18, 20 km 11:01, 25 km 11:43, 30 km 12:26, 35 km 13:09, 40 km 13:51 and the finish 14:10.",
+      "There are two U-turns (Gamsam in the west, Sinmae in the east), and you run Dalgubeol-daero between Banwoldang and Beomeo twice.",
+      "Water, medical and toilet locations had not been published as of 2026-12-10. They will be added once the race guide is out.",
+      "Daegu city says parts of the course may change after measurement, and the traffic-control page is still being prepared.",
+      "It is a World Athletics Gold Label race and held the label for four years in a row up to 2026. The 2027 label has not been confirmed yet.",
+      "Marathon entry (October 2026) and the extra round (23–24 November) have closed. Total capacity is 32,000."
+    ]
+  },
+  "sources": [
+    "https://daegumarathon.daegu.go.kr/",
+    "https://daegumarathon.daegu.go.kr/kor/index.do?menu_id=00001805",
+    "https://daegumarathon.daegu.go.kr/kor/index.do?menu_id=00001802",
+    "https://daegumarathon.daegu.go.kr/kor/index.do?menu_id=00001809",
+    "https://www.kbmaeil.com/article/20260920500342",
+    "https://kbmaeil.com/article/20260723500128",
+    "https://mobile.newsis.com/view/NISX20260222_0003521403"
+  ],
+  "live": null
+}

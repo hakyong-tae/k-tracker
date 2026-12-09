@@ -15,6 +15,19 @@ description: K-TRACKER에 대회 코스 페이지를 추가한다. 사용자가 
 - 대회 이름 또는 공식 사이트 주소
 - 없으면 물어볼 것: 종목(full/half/10k), 연도
 
+### 공개 GPX가 없을 때
+
+공식 코스맵(이미지)만 있으면 OSM 도로 위에 근사 경로를 그린다. 지도 이미지는 레포에 넣지 않는다.
+
+```bash
+node scripts/approx-route.mjs data/races/<slug>/waypoints.json --out data/races/<slug>/course.gpx --name "..."
+```
+
+- `waypoints.json`: 회전·반환 지점을 순서대로(`points`), 공식 km를 아는 지점엔 `km`. 출력되는 track km와 비교해 맞춘다.
+- 경유지가 도로 끝점에 붙으면 짧은 왕복 꺾임이 생긴다. 뷰어로 확대해서 확인하고 교차로 노드로 옮긴다.
+- OSM에 끊긴 구간(지하차도 등)은 `links`로 잇는다. `--no-ele`로 빠르게 반복한 뒤 마지막에 고도를 붙인다.
+- `courseSource.type`은 `approximated-from-official-map`.
+
 ## 1. 슬러그와 폴더
 
 - 슬러그: 영문 소문자-연도, 예 `chuncheon-2026`, `tokyo-2027`. 이미 있으면 사용자에게 확인.

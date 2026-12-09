@@ -1,0 +1,383 @@
+{
+  "slug": "gyeongju-2026",
+  "name": {
+    "ko": "2026 경주국제마라톤",
+    "en": "Gyeongju International Marathon 2026"
+  },
+  "date": "2026-10-17",
+  "startTime": "08:00",
+  "timezone": "Asia/Seoul",
+  "country": "KR",
+  "city": {
+    "ko": "경주",
+    "en": "Gyeongju"
+  },
+  "distance": "full",
+  "officialUrl": "https://www.gyeongjumarathon.com/",
+  "cutoff": "5:00",
+  "courseSource": {
+    "type": "approximated-from-official-map",
+    "url": "https://www.gyeongjumarathon.com/traffic",
+    "note": {
+      "ko": "공식 GPX가 없어 2026년 공식 코스 안내도와 교통통제 지도(10월 게시)를 따라 OpenStreetMap 도로 위에 그린 근사 경로예요. 도로 중심선에서 10 m 안쪽의 최단 주행선으로 다듬었고 측정 거리는 42.13 km(−0.1%)입니다. 반환점 세 곳의 위치는 공식 통제표의 거리(7.68·23.5·35.8 km)와 0.1 km 안에서 맞아요. 고도는 SRTM·ASTER 지형 자료를 평활화한 값입니다. 2027년 코스가 발표되거나 공식 GPX가 나오면 교체합니다.",
+      "en": "No official GPX has been published, so this track follows the official 2026 course map and traffic-control map (posted in October) and is drawn on OpenStreetMap roads. It is trimmed to the shortest line within 10 m of the road centre and measures 42.13 km (−0.1%). The three U-turns fall within 0.1 km of the distances in the official traffic table (7.68, 23.5 and 35.8 km). Elevation is smoothed SRTM/ASTER terrain data. It will be replaced when the 2027 course or an official GPX is released."
+    }
+  },
+  "pois": [
+    {
+      "km": 0,
+      "type": "landmark",
+      "name": {
+        "ko": "출발 – 경주시민운동장 북쪽 도로",
+        "en": "Start – road north of Gyeongju Civic Stadium"
+      }
+    },
+    {
+      "km": 0.95,
+      "type": "landmark",
+      "name": {
+        "ko": "황성지하차도네거리 – 남쪽으로",
+        "en": "Hwangseong underpass junction – turn south"
+      }
+    },
+    {
+      "km": 1.8,
+      "type": "landmark",
+      "name": {
+        "ko": "경주교 (북천)",
+        "en": "Gyeongju Bridge (Bukcheon)"
+      }
+    },
+    {
+      "km": 4.2,
+      "type": "landmark",
+      "name": {
+        "ko": "비단길입구 – 첨성대 쪽 길로",
+        "en": "Bidangil entrance – turn toward Cheomseongdae"
+      }
+    },
+    {
+      "km": 4.7,
+      "type": "landmark",
+      "name": {
+        "ko": "첨성대 남쪽",
+        "en": "South of Cheomseongdae"
+      }
+    },
+    {
+      "km": 5.7,
+      "type": "landmark",
+      "name": {
+        "ko": "대릉원 동쪽 – 태종로로 좌회전",
+        "en": "East side of Daereungwon – left onto Taejong-ro"
+      }
+    },
+    {
+      "km": 7.7,
+      "type": "turnaround",
+      "name": {
+        "ko": "1차 반환점 – 성건주민센터네거리 북쪽",
+        "en": "1st U-turn – just north of Seonggeon community centre junction"
+      }
+    },
+    {
+      "km": 11.2,
+      "type": "landmark",
+      "name": {
+        "ko": "오릉",
+        "en": "Oreung tombs"
+      }
+    },
+    {
+      "km": 13.8,
+      "type": "landmark",
+      "name": {
+        "ko": "교촌교 (남천)",
+        "en": "Gyochon Bridge (Namcheon)"
+      }
+    },
+    {
+      "km": 15.25,
+      "type": "landmark",
+      "name": {
+        "ko": "국립경주박물관 (박물관네거리)",
+        "en": "Gyeongju National Museum junction"
+      }
+    },
+    {
+      "km": 17.25,
+      "type": "landmark",
+      "name": {
+        "ko": "선덕네거리",
+        "en": "Seondeok junction"
+      }
+    },
+    {
+      "km": 20.6,
+      "type": "landmark",
+      "name": {
+        "ko": "알천교 – 북천 북쪽으로",
+        "en": "Alcheon Bridge – cross to the north bank"
+      }
+    },
+    {
+      "km": 23.6,
+      "type": "turnaround",
+      "name": {
+        "ko": "2차 반환점 – 보문교 앞",
+        "en": "2nd U-turn – before Bomun Bridge"
+      }
+    },
+    {
+      "km": 30.35,
+      "type": "landmark",
+      "name": {
+        "ko": "금장교네거리 – 형산강 강변로",
+        "en": "Geumjang Bridge junction – Hyeongsan riverside road"
+      }
+    },
+    {
+      "km": 34.35,
+      "type": "landmark",
+      "name": {
+        "ko": "신당교차로",
+        "en": "Sindang interchange"
+      }
+    },
+    {
+      "km": 35.9,
+      "type": "turnaround",
+      "name": {
+        "ko": "3차 반환점 – 자동차등록사업소 부근 (천북로)",
+        "en": "3rd U-turn – near the vehicle registration office (Cheonbuk-ro)"
+      }
+    },
+    {
+      "km": 41.5,
+      "type": "landmark",
+      "name": {
+        "ko": "금장교네거리 (두 번째)",
+        "en": "Geumjang Bridge junction (2nd pass)"
+      }
+    },
+    {
+      "km": 5,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 7.5,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 10,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 12.5,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 15,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 17.5,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 20,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 22.5,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 25,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 27.5,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 30,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 32.5,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 35,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 37.5,
+      "type": "water",
+      "name": null
+    },
+    {
+      "km": 40,
+      "type": "water",
+      "name": null
+    }
+  ],
+  "segments": [
+    {
+      "fromKm": 0,
+      "toKm": 5,
+      "title": {
+        "ko": "시민운동장 → 경주교 → 비단길입구 → 첨성대",
+        "en": "Civic Stadium → Gyeongju Bridge → Bidangil entrance → Cheomseongdae"
+      },
+      "tip": {
+        "ko": "시민운동장 북쪽에서 출발해 동쪽으로 갔다가 경주교를 건너 원화로를 따라 남쪽으로 내려갑니다. 4 km 조금 지나 비단길입구에서 크게 꺾어 첨성대 남쪽 길로 들어서요. 4 km까지 11 m쯤 완만하게 오를 뿐이니 붐비는 초반에는 페이스를 아끼세요.",
+        "en": "You start north of the Civic Stadium, head east, cross Gyeongju Bridge and run south on Wonhwa-ro. Just after 4 km a sharp turn at the Bidangil entrance takes you onto the path south of Cheomseongdae. The road rises only about 11 m over 4 km, so hold back while it is crowded."
+      }
+    },
+    {
+      "fromKm": 5,
+      "toKm": 10,
+      "title": {
+        "ko": "대릉원 → 서라벌네거리 → 성건 반환 → 서라벌네거리",
+        "en": "Daereungwon → Seorabeol → Seonggeon U-turn → Seorabeol"
+      },
+      "tip": {
+        "ko": "대릉원 동쪽 계림로를 올라 태종로에서 왼쪽으로 꺾고, 서라벌네거리에서 북쪽으로 올라 7.7 km에서 첫 U턴을 합니다. 5 km부터 10 km까지 조금씩 내려가는 편한 구간이니 반대편 주자들을 보며 리듬을 잡으세요.",
+        "en": "You run up Gyerim-ro on the east side of Daereungwon, turn left on Taejong-ro, then go north from Seorabeol junction to the first U-turn at 7.7 km. The road drops slightly from 5 to 10 km, so it is a good place to settle into rhythm."
+      }
+    },
+    {
+      "fromKm": 10,
+      "toKm": 15,
+      "title": {
+        "ko": "오릉 → 포석로 → 교촌교 → 일정로(남천)",
+        "en": "Oreung → Poseok-ro → Gyochon Bridge → Iljeong-ro (Namcheon)"
+      },
+      "tip": {
+        "ko": "오릉을 한 바퀴 돌아 포석로로 올라온 뒤, 첨성로와 교촌길을 거쳐 교촌교를 건너 남천 남쪽 일정로로 갑니다. 11 km 부근에 6 m 짧은 오르막, 13.5~15.5 km에 12 m 완만한 오르막이 있어요. 꺾이는 곳이 많으니 안쪽 라인을 타세요.",
+        "en": "You loop around Oreung, come back up Poseok-ro, then take Cheomseong-ro and Gyochon-gil across Gyochon Bridge to Iljeong-ro on the south side of the Namcheon stream. There is a short 6 m rise near 11 km and a gentle 12 m climb from 13.5 to 15.5 km. There are many turns, so run the inside line."
+      }
+    },
+    {
+      "fromKm": 15,
+      "toKm": 20,
+      "title": {
+        "ko": "박물관네거리 → 황룡사지 → 선덕네거리 → 원화로 → 알천남로",
+        "en": "Museum junction → Hwangnyongsa site → Seondeok → Wonhwa-ro → Alcheonnam-ro"
+      },
+      "tip": {
+        "ko": "박물관네거리에서 북쪽으로 올라 황룡사지를 끼고 서쪽으로 꺾은 뒤, 선덕네거리에서 원화로를 타고 북쪽으로 갑니다. 경주교는 건너지 않고 그 앞에서 오른쪽으로 꺾어 북천 남쪽 알천남로로 들어서요. 16.5 km부터 19.5 km까지 10 m쯤 내려갑니다.",
+        "en": "From the museum junction you go north, turn west past the Hwangnyongsa site, then take Wonhwa-ro north from Seondeok junction. You do not cross Gyeongju Bridge here: turn right just before it onto Alcheonnam-ro, south of the Bukcheon stream. The road drops about 10 m from 16.5 to 19.5 km."
+      }
+    },
+    {
+      "fromKm": 20,
+      "toKm": 25,
+      "title": {
+        "ko": "알천교 → 알천북로 → 보문교 앞 반환 → 알천북로",
+        "en": "Alcheon Bridge → Alcheonbuk-ro → U-turn before Bomun Bridge → Alcheonbuk-ro"
+      },
+      "tip": {
+        "ko": "20.6 km에서 알천교를 건너 북천 북쪽 알천북로로 갑니다. 20 km부터 23.5 km까지 36 m를 오르는 코스 최대 오르막이에요. 보문교 앞에서 U턴하면 그만큼 내려가니, 오르막에서는 페이스를 10초쯤 늦춰도 괜찮아요.",
+        "en": "At 20.6 km you cross Alcheon Bridge to Alcheonbuk-ro on the north bank. You climb 36 m from 20 to 23.5 km, the biggest climb of the course. After the U-turn before Bomun Bridge you get it back downhill, so it is fine to drop 10 seconds per km on the way up."
+      }
+    },
+    {
+      "fromKm": 25,
+      "toKm": 30,
+      "title": {
+        "ko": "알천북로 → 알천교 → 경주교 → 황성지하차도네거리",
+        "en": "Alcheonbuk-ro → Alcheon Bridge → Gyeongju Bridge → Hwangseong underpass junction"
+      },
+      "tip": {
+        "ko": "왔던 길로 알천교를 건너 알천남로를 지나고, 이번에는 경주교를 건너 북쪽으로 갑니다. 25 km부터 28 km까지 약 24 m를 내려가 페이스가 저절로 빨라지니, 30 km 이후를 위해 목표 페이스를 넘기지 마세요.",
+        "en": "You return over Alcheon Bridge and along Alcheonnam-ro, then this time cross Gyeongju Bridge and head north. The road drops about 24 m from 25 to 28 km and pace creeps up, so stay on goal pace and save it for after 30 km."
+      }
+    },
+    {
+      "fromKm": 30,
+      "toKm": 35,
+      "title": {
+        "ko": "금장교네거리 → 형산강 강변로 → 신당교차로 → 천북로",
+        "en": "Geumjang Bridge junction → Hyeongsan riverside road → Sindang interchange → Cheonbuk-ro"
+      },
+      "tip": {
+        "ko": "금장교네거리에서 오른쪽으로 꺾어 형산강 강변로를 따라 북쪽으로 곧게 갑니다. 34 km까지 11 m쯤 완만하게 내려가요. 강변이라 맞바람을 맞을 수 있으니 앞 주자 뒤에 붙어 가세요.",
+        "en": "Turn right at Geumjang Bridge junction and run straight north on the riverside road along the Hyeongsan River. It drops gently by about 11 m until 34 km. It can be windy, so tuck in behind other runners."
+      }
+    },
+    {
+      "fromKm": 35,
+      "toKm": 40,
+      "title": {
+        "ko": "신당 반환 → 신당교차로 → 형산강 강변로",
+        "en": "Sindang U-turn → Sindang interchange → Hyeongsan riverside road"
+      },
+      "tip": {
+        "ko": "마지막 U턴까지 34.5 km부터 10 m쯤 오르막이 있고, 35.9 km 자동차등록사업소 부근에서 돌아 강변로를 그대로 내려옵니다. 시야가 탁 트여 결승까지 멀게 느껴지니 다음 급수대까지만 생각하며 가세요.",
+        "en": "There is a rise of about 10 m from 34.5 km to the last U-turn at 35.9 km near the vehicle registration office, then you run back down the same riverside road. The open view makes the finish feel far away, so think only as far as the next water station."
+      }
+    },
+    {
+      "fromKm": 40,
+      "toKm": 42.195,
+      "title": {
+        "ko": "금장교네거리 → 계림중네거리 → 시민운동장 결승",
+        "en": "Geumjang Bridge junction → Gyerim Middle School junction → finish at Civic Stadium"
+      },
+      "tip": {
+        "ko": "금장교네거리에서 왼쪽으로 꺾으면 결승까지 700 m 정도입니다. 계림중네거리에서 오른쪽으로 한 번 더 꺾으면 결승선이 보이니 남은 힘을 모두 쓰세요.",
+        "en": "Turn left at Geumjang Bridge junction and the finish is about 700 m away. One more right turn at Gyerim Middle School junction brings you to the finish, so empty the tank."
+      }
+    }
+  ],
+  "notes": {
+    "ko": [
+      "2027년 대회 날짜는 아직 발표되지 않았어요(2026-12-10 기준). 이 페이지는 2026년 10월 17일(토) 대회 기준입니다. 4월 보문단지에서 열리는 경주벚꽃마라톤은 별개 대회이고 풀코스가 없어요.",
+      "풀코스는 08:00에 경주시민운동장 북쪽 도로에서 출발해 시민운동장 옆에서 끝납니다. 제한시간은 5시간이고, 공식 통제표상 결승 구간 통제는 13:35에 풀려요.",
+      "반환점은 세 곳입니다: 성건주민센터네거리(7.5 km 부근), 보문교(23.5 km 부근), 자동차등록사업소 부근 천북로(35.8 km 부근). 괄호 안 km는 공식 통제표 기준이에요.",
+      "공식 통제 지도에는 5 km부터 40 km까지 2.5 km마다 급수 표시가 있고, 여러 지점에 화장실과 구급차도 표시돼 있어요. 물 외 음료·간식 품목과 위치는 공개되지 않았습니다.",
+      "구간별 교통통제 종료 시각(2026, 참고): 서라벌네거리까지 09:20, 성건 왕복 09:35, 오릉 09:55, 박물관 10:25, 경주교 10:55, 보문교 왕복 11:20~11:55, 금장교네거리 12:10, 신당 왕복 12:50, 결승 13:35.",
+      "세계육상연맹 엘리트 라벨 대회로, 2025년에 처음 승격해 2026년까지 2년 연속 받았어요. 2026년 참가자는 약 2만 명이었습니다.",
+      "2026년 본접수는 5월 26일(화) 19:00에 동마클럽에서 선착순으로 열렸어요. 동아마라톤 멤버십 보유자는 우선접수를 할 수 있었고, 풀코스 참가비는 일반 7만 원, 티셔츠가 없는 매니아 6만 원이었습니다.",
+      "기록 조회는 공식 사이트에서 외부 계측 사이트로 연결돼 있어, 이 페이지에는 실시간 응원을 연결하지 않았어요."
+    ],
+    "en": [
+      "The 2027 date had not been announced as of 2026-12-10. This page is based on the 2026 race on Saturday 17 October. The Gyeongju Cherry Blossom Marathon in April at Bomun is a separate event with no full marathon.",
+      "The marathon starts at 08:00 on the road north of Gyeongju Civic Stadium and finishes beside the stadium. The cut-off is 5 hours, and the official traffic plan reopens the finish area at 13:35.",
+      "There are three U-turns: Seonggeon community centre junction (about 7.5 km), Bomun Bridge (about 23.5 km) and Cheonbuk-ro near the vehicle registration office (about 35.8 km). These km are from the official traffic-control table.",
+      "The official traffic-control map shows water every 2.5 km from 5 to 40 km, with toilets and ambulances marked at several points. Drink and food items and their locations have not been published.",
+      "Road closures by section (2026, for reference) end at: Seorabeol junction 09:20, Seonggeon out-and-back 09:35, Oreung 09:55, museum 10:25, Gyeongju Bridge 10:55, Bomun out-and-back 11:20–11:55, Geumjang Bridge junction 12:10, Sindang out-and-back 12:50, finish 13:35.",
+      "It is a World Athletics Elite Label race, first promoted in 2025 and labelled again in 2026. About 20,000 people took part in 2026.",
+      "General entry for 2026 opened on Tuesday 26 May at 19:00 on Dongma Club, first come, first served. Dong-A Marathon members had priority entry. The marathon fee was 70,000 won, or 60,000 won for the no-shirt option.",
+      "Results on the official site link to an external timing site, so live tracking is not connected on this page."
+    ]
+  },
+  "sources": [
+    "https://www.gyeongjumarathon.com/home",
+    "https://www.gyeongjumarathon.com/course",
+    "https://www.gyeongjumarathon.com/traffic",
+    "https://www.kbmaeil.com/article/20260927500126",
+    "https://kbmaeil.com/article/20261018500157",
+    "https://mbiz.heraldcorp.com/article/10885535",
+    "https://v.daum.net/v/7uJkJfyOcL",
+    "https://www.gyeongjumarathon.com/50",
+    "https://dongma.club/faq/list.html"
+  ],
+  "live": null
+}
